@@ -7,7 +7,7 @@
 - 🌱 I am currently doing frontend experiments
 
 - 🌎 My Portfolio
-https://nicateliyev.vercel.app
+https://nicat.pages.dev
 
 - 📫 How to reach me **nicateliyevv03@gmail.com**
 
